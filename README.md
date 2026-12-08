@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/versão-v0.9.1%20Beta-6C4DFF?style=flat-square" alt="Versão" />
+  <img src="https://img.shields.io/badge/versão-v0.9.2%20Beta-6C4DFF?style=flat-square" alt="Versão" />
   <img src="https://img.shields.io/badge/plataforma-Windows%2010%2F11-29B6F6?style=flat-square" alt="Windows" />
   <img src="https://img.shields.io/badge/arquitetura-Descentralizada-00C853?style=flat-square" alt="Descentralizada" />
 </p>
@@ -19,14 +19,14 @@
 
 ## Principais Recursos
 
-- **Interface Dark estilo Console:** carrossel central com capas em destaque, brilho ambiente dinâmico pela cor do projeto, navegação por teclado (`←`/`→`) e scroll do mouse.
+- **Interface Dark estilo Console:** carrossel central com capas em destaque (incluindo suporte a `.jxl` e opção de manter proporção centralizada sem cortar), brilho ambiente dinâmico pela cor do projeto, navegação por teclado (`←`/`→`) e scroll do mouse.
 - **Atalhos Rápidos no Hover:** abra a pasta do projeto, execute programas (`.exe`), abra arquivos específicos (no app padrão ou via *"Abrir com..."* do Windows) e acesse sites em 1 clique.
 - **Sincronização Direta com Google Drive (via Link):**
   - Login oficial Google OAuth 2.0 em 1 clique (sem precisar instalar Google Drive para Desktop).
-  - **Explorador Visual de Pastas e Exclusões:** selecione em **azul** o que enviar, em **vermelho** o que ignorar, e clique com o botão direito para ignorar extensões (ex.: `.psd`) globalmente ou por pasta.
+  - **Explorador Visual de Pastas e Exclusões:** selecione em **azul** o que enviar, em **vermelho** o que ignorar, e adicione extensões diretamente sem `*` separadas por `,`, `;` ou `/` (ex.: `.psd, .ai; .blend / .tmp`) ou pelo botão direito na pasta.
   - **Barra de Progresso e Fila de Envios** em tempo real no canto inferior direito.
 - **Colaboração Completa:**
-  - Separação visual entre **atualizações disponíveis (azul)** e **pendências diretas para você (vermelho)** com comentário obrigatório.
+  - Separação visual entre **atualizações disponíveis (azul)** e **pendências abertas (vermelho)** visíveis para todos os colaboradores, com envio para **Todos**, **Cargos específicos** ou pessoa individual e comentário obrigatório ao resolver.
   - **Lista de Tarefas** estilo Microsoft To Do (atribuição por pessoa ou cargo, urgência com raio, arrastar para reordenar e integração com MS To Do / Google Tasks / Todoist / Trello / Notion).
   - **Chat Transparente** no projeto (atalho `Espaço`, cores por cargo ou por pessoa e persistência local/Drive).
 - **Organização & Privacidade:**
@@ -42,9 +42,23 @@
 
 Não é necessário instalar Python nem Flutter para usar a versão portátil:
 
-1. Baixe o pacote portátil **`HyperHydra-v0.9.0-Windows-Portable.zip`**.
+1. Baixe o pacote portátil **`HyperHydra-v0.9.2-Windows-Portable.zip`**.
 2. Extraia toda a pasta `HyperHydra` para um local no seu computador (ex.: `Documentos\HyperHydra`).
 3. Dê dois cliques em **`Hyper Hydra.vbs`** *(ou execute `Criar Atalho na Area de Trabalho.vbs` para criar o ícone na Área de Trabalho)*.
+
+---
+
+## Como Empacotar uma Nova Versão (Desenvolvimento)
+
+```powershell
+# 1. Atualize "version" em launcher/version.json (ex.: "0.9.3")
+# 2. Gere o pacote portátil + pacote leve de Auto-Update + SHA-256:
+powershell -ExecutionPolicy Bypass -File scripts\build_release.ps1
+```
+
+Os arquivos são gerados em `dist/`:
+- `HyperHydra-vX.Y.Z-Windows-Portable.zip` — pacote completo para novos usuários/testadores.
+- `HyperHydra-Update.zip` + `HyperHydra-Update.zip.sha256` — anexos para o **GitHub Releases** público (`Taberna-da-Maca-Envenenada/HyperHydra`).
 
 ---
 
