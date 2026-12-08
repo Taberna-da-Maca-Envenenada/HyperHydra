@@ -48,20 +48,6 @@ Não é necessário instalar Python nem Flutter para usar a versão portátil:
 
 ---
 
-## Como Empacotar uma Nova Versão (Desenvolvimento)
-
-```powershell
-# 1. Atualize "version" em launcher/version.json (ex.: "0.9.1")
-# 2. Gere o pacote portátil + pacote leve de Auto-Update + SHA-256:
-powershell -ExecutionPolicy Bypass -File scripts\build_release.ps1
-```
-
-Os arquivos são gerados em `dist/`:
-- `HyperHydra-vX.Y.Z-Windows-Portable.zip` — pacote completo para novos usuários/testadores.
-- `HyperHydra-Update.zip` + `HyperHydra-Update.zip.sha256` — anexos para o **GitHub Releases** público (`Taberna-da-Maca-Envenenada/HyperHydra`).
-
----
-
 <p align="center">
   Desenvolvido por <strong>Taberna da Maçã Envenenada</strong> • Todos os direitos reservados.
 </p>
