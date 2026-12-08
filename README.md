@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/versão-v0.9.0%20Beta-6C4DFF?style=flat-square" alt="Versão" />
+  <img src="https://img.shields.io/badge/versão-v0.9.1%20Beta-6C4DFF?style=flat-square" alt="Versão" />
   <img src="https://img.shields.io/badge/plataforma-Windows%2010%2F11-29B6F6?style=flat-square" alt="Windows" />
   <img src="https://img.shields.io/badge/arquitetura-Descentralizada-00C853?style=flat-square" alt="Descentralizada" />
 </p>
