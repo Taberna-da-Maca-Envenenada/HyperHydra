@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/versão-v0.9.21%20Beta-6C4DFF?style=flat-square" alt="Versão" />
+  <img src="https://img.shields.io/badge/versão-v0.9.22%20Beta-6C4DFF?style=flat-square" alt="Versão" />
   <img src="https://img.shields.io/badge/plataforma-Windows%2010%2F11-29B6F6?style=flat-square" alt="Windows" />
   <img src="https://img.shields.io/badge/arquitetura-Descentralizada-00C853?style=flat-square" alt="Descentralizada" />
 </p>
@@ -24,7 +24,7 @@
 - **Sincronização Direta com Google Drive (via Link):**
   - Login oficial Google OAuth 2.0 em 1 clique (sem precisar instalar Google Drive para Desktop).
   - **Explorador Visual de Pastas e Exclusões:** selecione em **azul** o que enviar, em **vermelho** o que ignorar, e adicione extensões diretamente sem `*` separadas por `,`, `;` ou `/` (ex.: `.psd, .ai; .blend / .tmp`) ou pelo botão direito na pasta.
-  - **Barra de Progresso e Fila de Envios** em tempo real no canto inferior direito.
+  - **Envio Incremental (Delta) + Árvore Ordenada:** envia apenas arquivos novos ou modificados (comparando data de modificação + tamanho) com árvore hierárquica ordenada (`.hyperhydra/drive_file_tree.json`) e **Barra de Progresso e Fila de Envios** em tempo real no canto inferior direito.
 - **Colaboração Completa:**
   - Separação visual entre **atualizações disponíveis (azul)** e **pendências abertas (vermelho)** visíveis para todos os colaboradores, com envio para **Todos**, **Cargos específicos** ou pessoa individual e comentário obrigatório ao resolver.
   - **Lista de Tarefas** estilo Microsoft To Do (atribuição por pessoa ou cargo, urgência com raio, arrastar para reordenar e integração com MS To Do / Google Tasks / Todoist / Trello / Notion).
@@ -42,7 +42,7 @@
 
 Não é necessário instalar Python nem Flutter para usar a versão portátil:
 
-1. Baixe o pacote portátil **`HyperHydra-v0.9.21-Windows-Portable.zip`**.
+1. Baixe o pacote portátil **`HyperHydra-v0.9.22-Windows-Portable.zip`**.
 2. Extraia toda a pasta `HyperHydra` para um local no seu computador (ex.: `Documentos\HyperHydra`).
 3. Dê dois cliques em **`Hyper Hydra.vbs`** *(ou execute `Criar Atalho na Area de Trabalho.vbs` para criar o ícone na Área de Trabalho)*.
 
