@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/versão-v0.9.2%20Beta-6C4DFF?style=flat-square" alt="Versão" />
+  <img src="https://img.shields.io/badge/versão-v0.9.21%20Beta-6C4DFF?style=flat-square" alt="Versão" />
   <img src="https://img.shields.io/badge/plataforma-Windows%2010%2F11-29B6F6?style=flat-square" alt="Windows" />
   <img src="https://img.shields.io/badge/arquitetura-Descentralizada-00C853?style=flat-square" alt="Descentralizada" />
 </p>
@@ -31,7 +31,7 @@
   - **Chat Transparente** no projeto (atalho `Espaço`, cores por cargo ou por pessoa e persistência local/Drive).
 - **Organização & Privacidade:**
   - Múltiplas **categorias/perfis**, projetos **favoritos** (por categoria ou globais), **Finalizados**, **Arquivados** e **Projetos/Categorias Secretas protegidas por PIN**.
-  - Compartilhamento de categorias inteiras (incluindo apenas projetos vinculados ao Google Drive).
+  - Compartilhamento de categorias inteiras no modo **Zero-Leak** (cada projeto protegido pela permissão individual da sua pasta no Google Drive) e **reconhecimento automático de colaboradores** pelas permissões do Drive.
 - **Segurança & Atualizações Automáticas:**
   - Tokens OAuth criptografados localmente com **Windows DPAPI** (`CryptProtectData`), sessão local isolada com cookie `HttpOnly; SameSite=Strict` e proteção anti-CSRF.
   - **Auto-Update via GitHub Releases** com validação **SHA-256** ao iniciar o app e a cada 12 horas com a janela ativa.
@@ -42,7 +42,7 @@
 
 Não é necessário instalar Python nem Flutter para usar a versão portátil:
 
-1. Baixe o pacote portátil **`HyperHydra-v0.9.2-Windows-Portable.zip`**.
+1. Baixe o pacote portátil **`HyperHydra-v0.9.21-Windows-Portable.zip`**.
 2. Extraia toda a pasta `HyperHydra` para um local no seu computador (ex.: `Documentos\HyperHydra`).
 3. Dê dois cliques em **`Hyper Hydra.vbs`** *(ou execute `Criar Atalho na Area de Trabalho.vbs` para criar o ícone na Área de Trabalho)*.
 
