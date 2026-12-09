@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/versão-v0.9.26%20Beta-6C4DFF?style=flat-square" alt="Versão" />
+  <img src="https://img.shields.io/badge/versão-v0.9.27%20Beta-6C4DFF?style=flat-square" alt="Versão" />
   <img src="https://img.shields.io/badge/plataforma-Windows%2010%2F11-29B6F6?style=flat-square" alt="Windows" />
   <img src="https://img.shields.io/badge/arquitetura-Descentralizada-00C853?style=flat-square" alt="Descentralizada" />
 </p>
@@ -42,7 +42,7 @@
 
 Não é necessário instalar Python nem Flutter para usar a versão portátil:
 
-1. Baixe o pacote portátil **`HyperHydra-v0.9.26-Windows-Portable.zip`**.
+1. Baixe o pacote portátil **`HyperHydra-v0.9.27-Windows-Portable.zip`**.
 2. Extraia toda a pasta `HyperHydra` para um local no seu computador (ex.: `Documentos\HyperHydra`).
 3. Dê dois cliques em **`Hyper Hydra.vbs`** *(ou execute `Criar Atalho na Area de Trabalho.vbs` para criar o ícone na Área de Trabalho)*.
 
